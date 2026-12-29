@@ -1,0 +1,8 @@
+{
+  "name": "FeedForward",
+  "description": "Smart Food Redistribution & Monitoring App Dashboard",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
