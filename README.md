@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# FeedForward – AI-Powered Surplus Food Distribution Platform
 
-# Run and deploy your AI Studio app
+**Live Demo:** https://feed-forward-7xdq9r9cf-k-sai-pravalika.vercel.app
 
-This contains everything you need to run your app locally.
+**GitHub Repository:** https://github.com/sai-Pravalika08/feed-forward
 
-View your app in AI Studio: https://ai.studio/apps/49027c16-45bc-46cd-a5ef-d983c8f62b83
+FeedForward is an AI-powered platform designed to reduce food waste by connecting surplus food donors with people in need.
 
-## Run Locally
+### Technologies Used
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Google Gemini AI
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Features
+- Food Donations
+- AI Food Quality Assessment
+- Receiver Requests
+- Hunger Map
+- Delivery Agent Management
+- Donor Leaderboard
